@@ -16,6 +16,8 @@ Andrej Karpathy の動画 [Let's build GPT: from scratch, in code, spelled out](
 ChatGPTは、この基盤モデルに指示追従・人間のフィードバック学習(SFT / RLHF)を加えたもの。
 このリポジトリで作るのは事前学習部分のみ(Shakespeareの文字レベル言語モデル)。
 
+次トークン予測からAttention、KVキャッシュまでの仕組みは [GPT入門](notes/gpt-attention-basics.md) を参照。
+
 ## 使い方
 
 要[uv](https://docs.astral.sh/uv/)。依存関係は `pyproject.toml` で管理し、`uv.lock` で固定している。
